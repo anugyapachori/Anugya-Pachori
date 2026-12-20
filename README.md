@@ -8,5 +8,27 @@ I enjoy taking ideas from concepts to working prototypes, collaborating on inter
 
 🔐 **Interests:** Cybersecurity, Security Engineering, Software Development, AI and Problem Solving.
 
-🚀 **Currently exploring:** Python, C/C++, Data Structures & Algorithms, and Cybersecurity.
+🚀 **Currently exploring:** Python, C, Data Structures & Algorithms, and Cybersecurity.
+
+## 🛠️ Technical Skills & Interests
+
+**Programming Languages**
+- Python
+- C
+- Java
+
+**Cybersecurity Tools**
+- Wireshark
+- Nmap
+- Burp Suite
+
+**Development Tools**
+- Git & GitHub
+
+**Areas of Interest**
+Cybersecurity
+Software Development
+Artificial Intelligence
+Problem Solving
+- Problem Solving & Data Structures
 
