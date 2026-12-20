@@ -30,5 +30,19 @@ Cybersecurity
 Software Development
 Artificial Intelligence
 Problem Solving
+
+## 🚀 Featured Projects
+
+### SUBTERRA
+An interdisciplinary project exploring mycorrhizal soil systems for supporting agriculture in extraterrestrial environments.  
+**Focus:** Soil Engineering, Space Agriculture, Interdisciplinary Innovation.
+
+### SLOPEWATCH
+A landslide monitoring and early-warning project featuring simulated IoT sensors, a dashboard, and 3D terrain visualisation.  
+**Focus:** Python, Streamlit, IoT Simulation, 3D Visualisation.
+
+### HELIO PANEL
+A nature-inspired solar tracking system based on sunflower movement, exploring automated panel orientation and environmental monitoring.  
+**Focus:** Solar Tracking, Sensors, Embedded Systems
 - Problem Solving & Data Structures
 
